@@ -53,23 +53,23 @@ public class Main {
         System.out.println("При оплате 2000 рублей машину можно оставить на" + currentDay + " дня");
 
 
-        int budget1 = 2000;
+        int budgetOne = 2000;
         int totalDays = 0;
 
 
-        for (int currentDay1 = 1; budget1 > 0; currentDay1++) {
+        for (int currentDayOne = 1; budgetOne > 0; currentDayOne++) {
 
 
-            if (currentDay1 % 5 == 0) {
-                System.out.println("День " + currentDay1 + ": Бесплатный день! Остаток: " + budget1 + " ₽");
-                totalDays = currentDay1;
+            if (currentDayOne % 5 == 0) {
+                System.out.println("День " + currentDayOne + ": Бесплатный день! Остаток: " + budgetOne + " ₽");
+                totalDays = currentDayOne;
                 continue;
             }
 
 
-            budget1 -= 100;
-            System.out.println("День " + currentDay1 + ": Списано 100 ₽. Остаток: " + budget1 + " ₽");
-            totalDays = currentDay1;
+            budgetOne -= 100;
+            System.out.println("День " + currentDayOne + ": Списано 100 ₽. Остаток: " + budgetOne + " ₽");
+            totalDays = currentDayOne;
         }
 
         System.out.println("При оплате 2000 ₽ машину можно оставить на " + totalDays + " дня.");
