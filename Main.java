@@ -10,30 +10,25 @@ public class Main {
             }
         }
 
-        final int TOTAL_DISTANCE = 42195;
-        int currentDistance = 0;
-
+        int unchangebleDistance = 42195;
+        int changebleDistance = 0;
         do {
+            int distanceLeft = unchangebleDistance - changebleDistance;
+            System.out.println("Держитесь! Осталось бежать " + distanceLeft + "метров.");
 
-            int remainingDistance = TOTAL_DISTANCE - currentDistance;
-
-
-            System.out.println("Держитесь! Осталось " + remainingDistance + " метров.");
-
-
-            currentDistance += 500;
-
-        } while (currentDistance <= TOTAL_DISTANCE);
-
-        final int TOTAL_DISTANCE1 = 42195;
+            changebleDistance += 500;
+        } while (changebleDistance <= 42195);
 
 
-        for (int currentDistance1 = 0; currentDistance1 <= TOTAL_DISTANCE1; currentDistance1 += 500) {
-
-            int remainingDistance = TOTAL_DISTANCE1 - currentDistance1;
+        int totaDistance = 42195;
 
 
-            System.out.println("Держитесь! Осталось " + remainingDistance + " метров.");
+        for (int currentDistance = 0; currentDistance <= 42195; currentDistance += 500) {
+
+            int remainingDistance = totaDistance - currentDistance;
+
+
+            System.out.println("Держитесь! Осталось бежать " + remainingDistance + " метров. ");
         }
 
 
@@ -78,33 +73,28 @@ public class Main {
         int month = 0;
         double total = 0;
 
-        final double monthPayment = 15000;
-        final double targetSum = 12000000;
-        final double interestRate = 0.07;
-
 
         while (true) {
             month++;
 
 
-            total += monthPayment;
+            total += 15000;
 
 
             if (month % 6 == 0) {
-                total += total * interestRate;
+                total = total + (total * 7 / 100);
             }
 
 
-            System.out.printf("Месяц %d: сумма накоплений %.2f ₽%n", month, total);
+            System.out.printf("Месяц %d: текущая сумма накоплений %.2f ₽%n", month, total);
 
 
-            if (total >= targetSum) {
+            if (total >= 12000000) {
                 break;
             }
         }
 
-        System.out.println("Итого: цель достигнута! Понадобилось месяцев: " + month);
-        System.out.printf("Лет и месяцев: %d лет и %d мес.%n", (month / 12), (month % 12));
+        System.out.println(" Цель достигнута! Итоговый месяц " + month);
 
 
         int charge = 20;
@@ -114,30 +104,45 @@ public class Main {
             minute++;
             if (minute % 10 == 0) {
                 overheats++;
+                System.out.println("Зарядка прекращена!Устройство заряжено на " + charge + "%");
+
                 if (overheats > 3) {
+                    System.out.println("Зарядка прекращена! Текущий заряд " + charge + "%");
                     break;
                 }
-                System.out.println("Минута" + minute + ": перегрев № " + overheats + " Зарядка приостановлена на две минуты.");
+
                 minute += 2;
                 continue;
             }
+
             charge += 2;
-            if (charge >= 100)
+
+            if (charge > 100) {
                 charge = 100;
-            break;
+            }
         }
-        if (overheats > 3) {
-            System.out.println("Зарядка прекращена.Текущий заряд " + charge + "%");
-        } else {
-            System.out.println("Устройство полностью заряжено.Текущий заряд : " + charge + "%");
-        }
-        System.out.println("Время зарядки составило " + minute + " минуту.");
     }
+}
 
 
 
 
-    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
