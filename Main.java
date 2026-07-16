@@ -14,7 +14,7 @@ public class Main {
         int changebleDistance = 0;
         do {
             int distanceLeft = unchangebleDistance - changebleDistance;
-            System.out.println("Держитесь! Осталось бежать " + distanceLeft + "метров.");
+            System.out.println("Держитесь! До финиша осталось : " + distanceLeft + "метров.");
 
             changebleDistance += 500;
         } while (changebleDistance <= 42195);
@@ -28,7 +28,7 @@ public class Main {
             int remainingDistance = totaDistance - currentDistance;
 
 
-            System.out.println("Держитесь! Осталось бежать " + remainingDistance + " метров. ");
+            System.out.println("Держитесь! До финиша осталось : " + remainingDistance + " метров. ");
         }
 
 
@@ -45,7 +45,7 @@ public class Main {
         }
 
 
-        System.out.println("При оплате 2000 рублей машину можно оставить на" + currentDay + " дня");
+        System.out.println("При оплате на 2000 рублей машину можно оставить на" + currentDay + " дня");
 
 
         int budgetOne = 2000;
@@ -67,7 +67,7 @@ public class Main {
             totalDays = currentDayOne;
         }
 
-        System.out.println("При оплате 2000 ₽ машину можно оставить на " + totalDays + " дня.");
+        System.out.println("При оплате на 2000 ₽ машину можно оставить на " + totalDays + " дня.");
 
 
         int month = 0;
