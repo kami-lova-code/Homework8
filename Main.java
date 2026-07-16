@@ -6,7 +6,7 @@ public class Main {
         int firstFriday = 3;
         for (int i = 1; i <= 31; i++) {
             if ((i - firstFriday) % 7 == 0) {
-                System.out.println("Сегодня пятница " + i + "число.Необходимо сдать отчёт.");
+                System.out.println("Сегодня пятница " + i + " число.Необходимо сдать отчёт.");
             }
         }
 
@@ -42,15 +42,15 @@ public class Main {
         while (budget > 0) {
             currentDay++;
             if (currentDay % 5 == 0) {
-                System.out.println("День " + currentDay + " : бесплатный день.остаток - " + budget + "р");
+                System.out.println("День " + currentDay + " : Бесплатный день.остаток - " + budget + "р");
                 continue;
             }
             budget -= 100;
-            System.out.println("День " + currentDay + " : списано 100 рублей.Остаток - " + budget + "р");
+            System.out.println("День " + currentDay + " : Списано 100 рублей.Остаток - " + budget + "р");
         }
 
 
-        System.out.println("При оплате 2000 рублей машину можно оставить на" + currentDay + "дней");
+        System.out.println("При оплате 2000 рублей машину можно оставить на" + currentDay + " дня");
 
 
         int budget1 = 2000;
@@ -72,7 +72,7 @@ public class Main {
             totalDays = currentDay1;
         }
 
-        System.out.println("Результат: на 2000 ₽ машину можно оставить на " + totalDays + " дней.");
+        System.out.println("При оплате 2000 ₽ машину можно оставить на " + totalDays + " дня.");
 
 
         int month = 0;
@@ -131,7 +131,7 @@ public class Main {
         } else {
             System.out.println("Устройство полностью заряжено.Текущий заряд : " + charge + "%");
         }
-        System.out.println("Иремя зарядки составило " + minute + "минут.");
+        System.out.println("Время зарядки составило " + minute + " минуту.");
     }
 
 
