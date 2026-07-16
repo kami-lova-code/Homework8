@@ -42,7 +42,7 @@ public class Main {
         while (budget > 0) {
             currentDay++;
             if (currentDay % 5 == 0) {
-                System.out.println("День " + currentDay + " : бесплатный день.Остаток - " + budget + "р");
+                System.out.println("День " + currentDay + " : бесплатный день.остаток - " + budget + "р");
                 continue;
             }
             budget -= 100;
